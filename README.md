@@ -1,20 +1,12 @@
 <div align="center">
 
-```text
-> whoami
-xiayuyang750
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3DDC84,100:4285F4&height=200&section=header&text=xiayuyang750&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Android%20%C2%B7%20Python%20%C2%B7%20Full-stack&descAlignY=58" alt="header" />
 
-> stack
-Kotlin · Python · Vue · Rust · AI-assisted development
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=3DDC84&center=true&vCenter=true&width=600&lines=Multi-platform+content+downloader;Android+%2B+Python+%2B+FFmpeg;Build+tools+that+solve+real+problems)](https://git.io/typing-svg)
 
-> building
-水印工坊 —— 多平台内容解析下载器
+### 独立开发者 · Android / Python / 全栈
 
-> status
-把「能不能用」做成「好不好用」
-```
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=3DDC84&center=true&vCenter=true&width=620&lines=Multi-platform+content+downloader;Android+%2B+Python+%2B+FFmpeg;Build+tools+that+solve+real+problems)](https://git.io/typing-svg)
+把「能不能用」做成「好不好用」。
 
 </div>
 
@@ -22,37 +14,69 @@ Kotlin · Python · Vue · Rust · AI-assisted development
 
 ## 代表项目
 
-### [水印工坊 · 多平台内容解析下载器](https://github.com/xiayuyang750/multi-platform-video-downloader)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> 本地优先、无广告、零服务器的多平台解析下载器。
+<h3><a href="https://github.com/xiayuyang750/multi-platform-video-downloader">水印工坊</a></h3>
 
-- **11 个平台入口**：抖音、快手、小红书、微博、B站、YouTube、X、公众号等
-- **多形态支持**：视频、图文、图集、实况图；实况图可合成相册里会动的照片
-- **零环境依赖**：Python / FFmpeg / QuickJS 全部内置，Android 装完即用
-- **技术栈**：Kotlin · Jetpack Compose · Python · Chaquopy · FFmpeg · Media3
+<p>本地优先、无广告、零服务器的多平台内容解析下载器。</p>
 
-### [爬虫 · 逆向 · 渗透 SOP](https://github.com/xiayuyang750/crawler-reverse-pentest-sop)
+<ul>
+<li><b>11 个平台入口</b>：抖音、快手、小红书、微博、B站、YouTube、X、公众号等</li>
+<li><b>多形态支持</b>：视频、图文、图集、实况图；实况图可合成相册里会动的照片</li>
+<li><b>零环境依赖</b>：Python / FFmpeg / QuickJS 全部内置，Android 装完即用</li>
+</ul>
 
-> 从目标还原到纯协议交付的工程化方法。
+<p><code>Kotlin</code> <code>Jetpack Compose</code> <code>Python</code> <code>Chaquopy</code> <code>FFmpeg</code></p>
 
-- AI Skill 包 + 项目规则 + 安全边界验证
-- 覆盖接口分析、签名还原、风控边界与交付验证
-- **技术栈**：Python · 逆向 · 渗透测试
+</td>
+<td width="50%" valign="top">
 
-### [数码产品差评分析平台](https://github.com/xiayuyang750/digital-product-review-analysis)
+<h3><a href="https://github.com/xiayuyang750/crawler-reverse-pentest-sop">爬虫 · 逆向 · 渗透 SOP</a></h3>
 
-> 基于真实电商差评的全栈分析系统。
+<p>从目标还原到纯协议交付的工程化方法。</p>
 
-- NLP 关键词提取、多维可视化、GLM 大模型流式解读
-- **技术栈**：Vue 3 · FastAPI · NLP · GLM
+<ul>
+<li>AI Skill 包 + 项目规则 + 安全边界验证</li>
+<li>覆盖接口分析、签名还原、风控边界与交付验证</li>
+</ul>
 
-### [GLM Vision MCP](https://github.com/xiayuyang750/glm-vision-mcp)
+<p><code>Python</code> <code>逆向</code> <code>渗透测试</code></p>
 
-> 给纯文本推理模型补上视觉能力。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- 封装 GLM-4.6V-Flash 等视觉模型为可调用的 MCP 工具
-- 可接入 Cursor、Trae CN、Cline 等客户端
-- **技术栈**：Python · MCP · VLM
+<h3><a href="https://github.com/xiayuyang750/digital-product-review-analysis">数码产品差评分析平台</a></h3>
+
+<p>基于真实电商差评的全栈分析系统。</p>
+
+<ul>
+<li>NLP 关键词提取、多维可视化、GLM 大模型流式解读</li>
+<li>帮助企业 / 消费者洞察产品真实痛点</li>
+</ul>
+
+<p><code>Vue 3</code> <code>FastAPI</code> <code>NLP</code> <code>GLM</code></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/xiayuyang750/glm-vision-mcp">GLM Vision MCP</a></h3>
+
+<p>给纯文本推理模型补上视觉能力。</p>
+
+<ul>
+<li>封装 GLM-4.6V-Flash 等视觉模型为可调用的 MCP 工具</li>
+<li>可接入 Cursor、Trae CN、Cline 等客户端</li>
+</ul>
+
+<p><code>Python</code> <code>MCP</code> <code>VLM</code></p>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -66,6 +90,12 @@ Kotlin · Python · Vue · Rust · AI-assisted development
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+---
+
+## 目前在做
+
+> 水印工坊 v1.0.7：快手实况、知乎平台调研、更多内容形态覆盖。
 
 ---
 
